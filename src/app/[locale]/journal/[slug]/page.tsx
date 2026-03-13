@@ -13,13 +13,16 @@ interface PostPageProps {
   params: Promise<{ locale: string; slug: string }>;
 }
 
-export async function generateStaticParams({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-  return getAllSlugs(locale as "en" | "ru").map((slug) => ({ slug }));
+export function generateStaticParams(): Array<{ locale: string; slug: string }> {
+  const locales = ["en", "ru"] as const;
+  const params: Array<{ locale: string; slug: string }> = [];
+  for (const locale of locales) {
+    const slugs = getAllSlugs(locale);
+    for (const slug of slugs) {
+      params.push({ locale, slug });
+    }
+  }
+  return params;
 }
 
 export async function generateMetadata({ params }: PostPageProps): Promise<Metadata> {
