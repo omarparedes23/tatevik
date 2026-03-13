@@ -11,13 +11,15 @@ interface SoulPostPageProps {
   params: Promise<{ locale: string; slug: string }>;
 }
 
-export async function generateStaticParams({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-  return getSoulPosts(locale as "en" | "ru").map((p) => ({ slug: p.slug }));
+export function generateStaticParams() {
+  const locales = ["en", "ru"] as const;
+
+  return locales.flatMap((locale) =>
+    getSoulPosts(locale).map((post) => ({
+      locale,
+      slug: post.slug,
+    }))
+  );
 }
 
 export async function generateMetadata({ params }: SoulPostPageProps): Promise<Metadata> {

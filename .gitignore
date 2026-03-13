@@ -49,3 +49,4 @@ next-env.d.ts
 *.log
 CLAUDE.md
 analisis_proyecto.md
+AGENT_MEMORY.md
