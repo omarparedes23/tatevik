@@ -1,0 +1,83 @@
+{
+  "nav": {
+    "home":    "Home",
+    "about":   "About",
+    "journal": "Journal",
+    "soul":    "Soul",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "home": {
+    "heroQuote":    "Live brightly, love sincerely, be yourself and always choose only the best.",
+    "heroSubtitle": "A journal on style, life, and the art of noticing.",
+    "featured":     "A Quiet Conversation",
+    "readMore":     "Read",
+    "viewAll":      "View All",
+    "categories":   "Explore by Category"
+  },
+  "about": {
+    "eyebrow":    "About",
+    "title":      "Citizen of the World",
+    "intro":      "I believe that everything in life is art.",
+    "body1":      "What you do. How you dress. How you love someone and how you speak. Your smile and your personality. What you believe in and all your dreams. The way you pour your tea. How you decorate your home. Or how you have fun. The food you cook. What your handwriting looks like. And the way you feel. Life is art.",
+    "body2":      "",
+    "body3":      "This is a space where beauty lives in the quiet — in what is often overlooked, in the detail that most pass by too quickly. A place for reflection, for softness, for the things that matter without needing to be loud.",
+    "body4":      "This journal is my attempt to articulate what it means to live beautifully — not expensively, not performatively, but truly. I invite you to read slowly.",
+    "signoff":    "— Tata",
+    "values":     "What I believe in",
+    "value1Title": "Slowness",
+    "value1Body":  "The ability to pause is the greatest luxury of our time.",
+    "value2Title": "Authenticity",
+    "value2Body":  "Style is only real when it costs you something true.",
+    "value3Title": "Observation",
+    "value3Body":  "Nothing is ordinary when you learn to really look."
+  },
+  "journal": {
+    "eyebrow":     "Journal",
+    "title":       "A Quiet Conversation",
+    "subtitle":    "On style, life, love, and the quiet art of simply being.",
+    "allCategory": "All",
+    "readMore":    "Read",
+    "minRead":     "min read"
+  },
+  "soul": {
+    "eyebrow":  "Soul",
+    "title":    "Cries of the Soul",
+    "subtitle": "I know you will find yourself in the lines I have written.",
+    "readMore": "Enter"
+  },
+  "gallery": {
+    "eyebrow":  "Gallery",
+    "title":    "A Visual Diary",
+    "subtitle": "Places, textures, and moments that held my attention long enough to remember."
+  },
+  "contact": {
+    "eyebrow":     "Contact",
+    "title":       "Let's Connect",
+    "subtitle":    "The best place to reach me is Instagram. I respond to messages that come from the heart.",
+    "instagram":   "Follow on Instagram",
+    "email":       "Or write to me",
+    "note":        "I read every message, though I reply at my own pace — slowly and thoughtfully."
+  },
+  "categories": {
+    "style":         "Style",
+    "life":          "Life",
+    "relationships": "Relationships",
+    "travel":        "Travel",
+    "psychology":    "Psychology",
+    "dance":         "Dance",
+    "inspiration":   "Inspiration",
+    "soul":          "Soul"
+  },
+  "meta": {
+    "siteTitle":       "Tatevik — Journal of a Thoughtful Life",
+    "siteDescription": "A feminine editorial journal on style, life, beauty, and the quiet art of noticing.",
+    "ogTitle":         "Tatevik",
+    "ogDescription":   "Conversations on living beautifully."
+  },
+  "footer": {
+    "tagline":    "Living deliberately, writing slowly.",
+    "rights":     "All rights reserved.",
+    "madeWith":   "Made with love in Moscow."
+  }
+}

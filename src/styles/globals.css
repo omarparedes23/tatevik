@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Design Tokens ─────────────────────────────────────── */
+:root {
+  --color-beige-50:   #FAF6F3;
+  --color-beige-100:  #F5EEE8;
+  --color-beige-200:  #EDE1D4;
+  --color-brown-500:  #8B7355;
+  --color-brown-700:  #54432C;
+  --color-rose-dust:  #C4A5A0;
+  --color-rose-pale:  #F9EDEF;
+  --color-pink-soft:  #F2D6D6;
+  --color-pink-dusty: #E8C4C4;
+  --color-lavender:   #E3DDF2;
+  --color-gold:       #D4AF37;
+  --font-serif:       "Playfair Display", Georgia, serif;
+  --font-sans:        "Inter", system-ui, sans-serif;
+}
+
+/* ─── Base ───────────────────────────────────────────────── */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-beige-50);
+    color: var(--color-brown-700);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    color: #3A2E1E;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  ::selection {
+    background-color: #D4AF3730;
+    color: #3A2E1E;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar        { width: 6px; }
+  ::-webkit-scrollbar-track  { background: var(--color-beige-100); }
+  ::-webkit-scrollbar-thumb  { background: var(--color-brown-500); border-radius: 3px; }
+}
+
+/* ─── Components ─────────────────────────────────────────── */
+@layer components {
+  /* Gold divider */
+  .divider-gold {
+    @apply w-12 h-px bg-gold my-8;
+  }
+
+  /* Eyebrow label */
+  .eyebrow {
+    @apply text-xs tracking-[0.2em] uppercase font-medium text-brown-500;
+  }
+
+  /* Editorial section spacing */
+  .section-padding {
+    @apply py-20 px-6 md:px-12 lg:px-20;
+  }
+
+  /* Hover underline from left */
+  .link-underline {
+    @apply relative;
+  }
+  .link-underline::after {
+    content: "";
+    @apply absolute bottom-0 left-0 w-0 h-px bg-gold transition-all duration-300;
+  }
+  .link-underline:hover::after {
+    @apply w-full;
+  }
+
+  /* Article card image hover */
+  .card-image-wrap {
+    @apply overflow-hidden;
+  }
+  .card-image-wrap img {
+    @apply transition-transform duration-700 ease-editorial;
+  }
+  .card-image-wrap:hover img {
+    @apply scale-105;
+  }
+}
+
+/* ─── Utilities ──────────────────────────────────────────── */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-soul {
+    background-color: #F7EAEA;
+  }
+
+  /* Hero soft marble / fluid-art gradient */
+  .hero-gradient {
+    background:
+      radial-gradient(ellipse at 12% 50%, rgba(232, 196, 196, 0.55) 0%, transparent 55%),
+      radial-gradient(ellipse at 88% 12%, rgba(227, 221, 242, 0.65) 0%, transparent 48%),
+      radial-gradient(ellipse at 60% 88%, rgba(242, 214, 214, 0.45) 0%, transparent 45%),
+      radial-gradient(ellipse at 35% 20%, rgba(227, 221, 242, 0.35) 0%, transparent 42%),
+      radial-gradient(ellipse at 75% 60%, rgba(242, 214, 214, 0.3) 0%, transparent 38%),
+      linear-gradient(150deg, #FAF6F3 0%, #F7EDF2 35%, #F2EBF8 65%, #FAF3F5 100%);
+  }
+
+  /* Delicate ornamental separator */
+  .ornament {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    justify-content: center;
+  }
+  .ornament::before,
+  .ornament::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    height: 1px;
+    background: var(--color-gold);
+    opacity: 0.6;
+  }
+
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .ease-editorial {
+    transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+  }
+}
+
+/* ─── MDX / Prose overrides ──────────────────────────────── */
+.prose-editorial {
+  --tw-prose-body:          #54432C;
+  --tw-prose-headings:      #3A2E1E;
+  --tw-prose-links:         #D4AF37;
+  --tw-prose-bold:          #3A2E1E;
+  --tw-prose-quotes:        #8B7355;
+  --tw-prose-quote-borders: #D4AF37;
+  --tw-prose-hr:            #DDD0BB;
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.85;
+}
+
+.prose-editorial h1,
+.prose-editorial h2,
+.prose-editorial h3,
+.prose-editorial h4 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+}
+
+.prose-editorial blockquote {
+  border-left-color: var(--color-gold);
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--color-brown-500);
+}
+
+/* ─── Masonry grid ───────────────────────────────────────── */
+.masonry-grid {
+  columns: 1;
+  column-gap: 2rem;
+}
+@media (min-width: 640px)  { .masonry-grid { columns: 2; } }
+@media (min-width: 1024px) { .masonry-grid { columns: 3; } }
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 2rem;
+}
